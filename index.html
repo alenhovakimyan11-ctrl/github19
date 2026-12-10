@@ -29,9 +29,9 @@
         </div>
     </header>
 
-    <div class="menu">
+    <div class="menu"  id="menu">
         <button class="close"><img src="./nkarner/Close.svg" alt=""></button>
-        <a>How to start</a>
+        <a class="first">How to start</a>
         <a>Services</a>
         <a>Technologies</a>
         <a>Careers</a>
@@ -209,11 +209,13 @@
             <div>
                 <img src="./nkarner/logo 1.svg">
                 <p>Expertly trained, battle-tested, elite software developers on demand</p>
-                <img class="svg1" src="./nkarner/Phone enabled.svg"><p> +94 713249222</p>
-                <img class="svg1" src="./nkarner/Email.svg"><p> hello@courtney.lk</p>
-                    <img class="svg1" src="./nkarner/Location on.svg">
-                    <span>Courtney Lanka (Private) Limited<br>Level 35<br>World Trade Center<br>Colombo 01</span>
-               
+                <img class="svg1" src="./nkarner/Phone enabled.svg">
+                <p> +94 713249222</p>
+                <img class="svg1" src="./nkarner/Email.svg">
+                <p> hello@courtney.lk</p>
+                <img class="svg1" src="./nkarner/Location on.svg">
+                <span>Courtney Lanka (Private) Limited<br>Level 35<br>World Trade Center<br>Colombo 01</span>
+
             </div>
 
             <div>
@@ -260,23 +262,20 @@
     </footer>
 
     <script>
-        const menu = document.querySelector('.menu');
+        function openMenu() {
+            menu.classList.add('open');
+        }
+
+        function closeMenu() {
+            menu.classList.remove('open');
+        }
+
+        const menu = document.getElementById("menu");
         const burger = document.querySelector('.burger');
         const closeBtn = document.querySelector('.close');
 
-        burger.onclick = function () {
-            menu.classList.add('open');
-        };
-
-        closeBtn.onclick = function () {
-            menu.classList.remove('open');
-        };
-
-        menu.onclick = function (e) {
-            if (e.target.tagName === 'A') {
-                menu.classList.remove('open');
-            }
-        };
+        burger.onclick = openMenu;
+        closeBtn.onclick = closeMenu;
     </script>
 
 </body>

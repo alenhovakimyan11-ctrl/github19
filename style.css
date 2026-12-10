@@ -413,20 +413,11 @@ footer p img {
         font-size: 2rem;
     }
 
-    .menu a:first-of-type {
+    .menu .first {
         color: #F7A91F;
     }
 
-    .menu .down {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-    }
 
-    .menu .down::after {
-        width: 10px;
-        height: 10px;
-    }
 
     .menu .btn {
         margin-top: 1.5rem;
