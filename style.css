@@ -377,3 +377,288 @@ footer p img {
     padding: 1.2rem 0;
     border-top: 1px solid #C4C4C4;
 }
+
+
+
+
+@media (max-width: 1100px) {
+    nav {
+        display: none;
+    }
+
+    .burger {
+        display: inline-block;
+    }
+
+    .menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        z-index: 10;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        width: 100%;
+        height: 100vh;
+        padding: 8rem 38px 2rem;
+        background: #fff;
+        transition: right 0.3s;
+    }
+
+    .menu.open {
+        right: 0;
+    }
+
+    .menu a {
+        font-size: 2rem;
+    }
+
+    .menu a:first-of-type {
+        color: #F7A91F;
+    }
+
+    .menu .down {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .menu .down::after {
+        width: 10px;
+        height: 10px;
+    }
+
+    .menu .btn {
+        margin-top: 1.5rem;
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .close {
+        position: absolute;
+        top: 20px;
+        right: 25px;
+        border: none;
+        background: none;
+        color: #16205F;
+        font-size: 1.9rem;
+        cursor: pointer;
+    }
+}
+
+@media (max-width: 1000px) {
+    .hero p {
+        font-size: 1.2rem;
+    }
+
+    .solutions {
+        grid-template-columns: 1fr;
+        margin-top: 7rem;
+    }
+
+    .mob {
+        display: block;
+    }
+
+    .mob h2 {
+        margin: 0.5rem 0 1rem;
+    }
+
+    .mob p {
+        max-width: 500px;
+    }
+
+    .stepsss {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tech>div {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .teams {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact {
+        flex-direction: column;
+    }
+
+    .contact>img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+    }
+
+    .contact form {
+        width: 100%;
+        margin: 0;
+        padding: 3rem 1rem;
+    }
+
+    .cols {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 700px) {
+    header {
+        border-bottom: 0;
+    }
+
+    header img {
+        height: 59px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        margin-top: 0;
+        padding: 0;
+    }
+
+    .hero div {
+        width: 100%;
+        margin: 0;
+        padding: 32px 20px;
+    }
+
+    .hero p,
+    .mob p,
+    .team>p {
+        font-size: 1.25rem;
+    }
+
+    .hero p {
+        margin: 1rem 0 2rem;
+    }
+
+    .hero .btn {
+        display: block;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 100%;
+        height: 216px;
+        border-radius: 0 0 0 100px;
+    }
+
+    .solutions {
+        gap: 3rem;
+        margin-top: 4.5rem;
+    }
+
+    .sol {
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .sol img {
+        width: 124px;
+        height: 124px;
+    }
+
+    .solution p {
+        font-size: 1rem;
+    }
+
+    .steps {
+        margin-top: 5rem;
+    }
+
+    .steps h2 {
+        color: #fff;
+    }
+
+    .steps p {
+        max-width: 260px;
+        font-size: 1rem;
+    }
+
+    .stepsss {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        margin-top: 3rem;
+    }
+
+    .team {
+        margin-top: 5rem;
+    }
+
+    .teams {
+        gap: 3rem 1rem;
+    }
+
+    .member {
+        align-items: center;
+        text-align: center;
+    }
+
+    .member img {
+        width: 124px;
+        height: 124px;
+    }
+
+    .tech {
+        margin-top: 5rem;
+    }
+
+    .tech>div {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .tech img {
+        max-width: 40%;
+        max-height: 70px;
+    }
+
+    .contact {
+        margin-top: 4rem;
+        padding: 0;
+    }
+
+    .contact>img {
+        height: 565px;
+        border-radius: 0 100px 0 0;
+    }
+
+    .contact form {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        width: calc(100% - 38px);
+        margin: -186px 19px 0;
+        padding: 2rem;
+        border-radius: 0;
+    }
+
+    form h2,
+    .wide {
+        grid-column: 1;
+    }
+
+    form button {
+        grid-column: 1;
+    }
+
+    .cols {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 450px) {
+    .teams {
+        grid-template-columns: 1fr;
+    }
+
+    .cols {
+        grid-template-columns: 1fr;
+    }
+}
